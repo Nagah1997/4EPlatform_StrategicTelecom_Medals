@@ -1,0 +1,16 @@
+[
+  {
+    "Id": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf775",
+    "Name": "Sample Name",
+    "Year": 2025,
+    "giving_Time": 3,
+    "Description": "Sample description",
+    "imagename": "medal.jpeg",
+    "Imagepath": "wwwroot/Default/medal.jpeg",
+    "notification": 2,
+    "Message": "This is a message",
+    "IsDraft": false,
+    "CategoryId": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf774"
+  }
+
+]

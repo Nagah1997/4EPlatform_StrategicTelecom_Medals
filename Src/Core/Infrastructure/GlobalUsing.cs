@@ -1,0 +1,19 @@
+﻿global using _4EPlatform.Domain;
+global using _4EPlatform.Domain.Models.lookup;
+global using _4EPlatForm.Infrastructure.Context;
+global using _4EPlatForm.Infrastructure.Extensions;
+global using _4EPlatForm.Infrastructure.Repositories;
+global using Domain.Enums;
+global using Domain.Models.Medals;
+global using DTO;
+global using Microsoft.AspNetCore.Http;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Infrastructure;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.EntityFrameworkCore.Migrations;
+global using Microsoft.EntityFrameworkCore.Storage;
+global using System.Collections;
+global using System.Dynamic;
+global using System.Linq.Expressions;
+global using System.Security.Claims;
+

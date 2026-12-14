@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf776",
+    "LastDate": "2026-01-01T00:00:00",
+    "Owner": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "Number": 1,
+    "avalible_For": 0,
+
+    "MedalId": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf775"
+
+  },
+
+  {
+    "Id": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf777",
+    "LastDate": "2026-01-01T00:00:00",
+    "Owner": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "Number": 1,
+    "avalible_For": 1,
+
+    "MedalId": "a3b2e179-ec4c-42b0-9a6c-08dbe5ddf775"
+
+  }
+]

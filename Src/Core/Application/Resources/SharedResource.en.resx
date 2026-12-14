@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>Added Successfully</value>
+    <comment>Added Successfully</comment>
+  </data>
+  <data name="CanNotAddMoreOrLessThanFourSubMedalsInQuarterlyGivigingTime" xml:space="preserve">
+    <value>Can Not Add More Or Less Than Four SubMedalsInQuarterlyGivigingTime</value>
+  </data>
+  <data name="CanNotAddMoreOrlessThanTwelveSubMedalsInMonthlyGivigingTime" xml:space="preserve">
+    <value>Can't Add More Or less Than TwelveSubMedalsInMonthlyGivigingTime</value>
+  </data>
+  <data name="CannotAddMoreThanOneSubMedalInAnnuallyGivigingTime" xml:space="preserve">
+    <value>Can't Add More Than One Sub Medal In Annually Giviging Time</value>
+  </data>
+  <data name="CategoryRetrievedSuccessfully" xml:space="preserve">
+    <value>Category Retrieved Successfully</value>
+    <comment>Category Retrieved Successfully</comment>
+  </data>
+  <data name="DeletedSuccessfully" xml:space="preserve">
+    <value>Deleted Successfully</value>
+    <comment>Deleted Successfully</comment>
+  </data>
+  <data name="GivingUpdatedSuccessfully" xml:space="preserve">
+    <value>Giving Updated Successfully</value>
+  </data>
+  <data name="MedalIsRetrievedSuccessfully" xml:space="preserve">
+    <value>Medal Is Retrieved Successfully</value>
+    <comment>Medal Is Retrieved Successfully</comment>
+  </data>
+  <data name="MedalLoggedinuserNotFount" xml:space="preserve">
+    <value>Medal Loggedin user Not Fount</value>
+    <comment>Medal Loggedin user Not Fount</comment>
+  </data>
+  <data name="MedalLoggedinuserRetrievedSuccessfully" xml:space="preserve">
+    <value>Medal Loggedin user Retrieved Successfully</value>
+    <comment>Medal Loggedin user Retrieved Successfully</comment>
+  </data>
+  <data name="MedalWithIDCanNotUpdateAsItIsPublish" xml:space="preserve">
+    <value>Medal WithID Can Not Update As It Is Publish</value>
+  </data>
+  <data name="NameArabicMustNotEmpty" xml:space="preserve">
+    <value>Name Arabic Must Not Empty</value>
+  </data>
+  <data name="NameArabicNotNULL" xml:space="preserve">
+    <value>Name Arabic Not NULL</value>
+  </data>
+  <data name="NameEnglishMustNotEmpty" xml:space="preserve">
+    <value>Name English Must Not Empty</value>
+  </data>
+  <data name="NameEnglishNotNULL" xml:space="preserve">
+    <value>Name English Not NULL</value>
+  </data>
+  <data name="NameInArabicMustBeWrittenInArabicAAndCanContainNumbers" xml:space="preserve">
+    <value>Name In Arabic Must Be Written In Arabic  And Can Contain Numbers</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>Not Found</value>
+    <comment>Not Found</comment>
+  </data>
+  <data name="OwnerMustNotBeEmptywhenIsDraft" xml:space="preserve">
+    <value>Owner Must Be Not Empty when It Is not Draft</value>
+  </data>
+  <data name="SubMedalsRetrievedSuccessfully" xml:space="preserve">
+    <value>SubMedals Retrieved Successfully</value>
+    <comment>SubMedals Retrieved Successfully</comment>
+  </data>
+  <data name="TheCombinationOfNameArAndNameEnMustBeUnique" xml:space="preserve">
+    <value>The Combination Of NameAr And NameEn Must Be Unique</value>
+    <comment>The Combination Of NameAr And NameEn Must Be Unique</comment>
+  </data>
+  <data name="ThisCategoryUsedInMedals" xml:space="preserve">
+    <value>This Category Used In Medals</value>
+    <comment>This Category Used In Medals</comment>
+  </data>
+  <data name="ThisUserHadGivinThisMeddals" xml:space="preserve">
+    <value>This User Had Givin This Medals</value>
+  </data>
+  <data name="ThisYearHaveAlreadyThisMedal" xml:space="preserve">
+    <value>This Year Have Already This Medal</value>
+    <comment>This Year Have Already This Medal</comment>
+  </data>
+  <data name="UpdateSuccessfully" xml:space="preserve">
+    <value>Update Successfully</value>
+    <comment>Update Successfully</comment>
+  </data>
+  <data name="CanNotAddMoreOrLessThanTwoSubMedalsInSemi_annuallyGivigingTime" xml:space="preserve">
+    <value>Can Not Add More Or Less Than TwoSubMedals In Semi_annually GivigingTime</value>
+  </data>
+  <data name="SubMedalFinshed" xml:space="preserve">
+    <value>SubMedal Finshed</value>
+  </data>
+  <data name="AlreadyIsExist" xml:space="preserve">
+    <value>Already Is Exist</value>
+  </data>
+  <data name="PleaseDonNotSendUserAndOrg" xml:space="preserve">
+    <value>Please Don Not Send User And Org</value>
+  </data>
+  <data name="IDnotfoundornothavesubMedaltogive" xml:space="preserve">
+    <value>ID not found or not have sub Medal to give</value>
+  </data>
+  <data name="Younothavepermission" xml:space="preserve">
+    <value>You not have permission</value>
+  </data>
+  <data name="YoucantGiveMorethan" xml:space="preserve">
+    <value>You can't Give More than</value>
+  </data>
+  <data name="AavalibeForIsRequired" xml:space="preserve">
+    <value>available For Is Required</value>
+  </data>
+  <data name="NumberOFMedalISRequired" xml:space="preserve">
+    <value>Number OF Medal IS Required</value>
+  </data>
+  <data name="numberOfGivingSubMedalShouldBeLessThanOrEqualSumUsersAndOrgs" xml:space="preserve">
+    <value>number of giving subMedal should be less than or equal sum users and orgs</value>
+  </data>
+  <data name="RetrievedSuccessfully" xml:space="preserve">
+    <value>Retrieved Successfully</value>
+  </data>
+  <data name="FailedToSave" xml:space="preserve">
+    <value>Failed To Save</value>
+  </data>
+  <data name="NameInEnglishMustBeWrittenInEnglishAndCanContainNumbers" xml:space="preserve">
+    <value>Name In English Must Be WrittenIn English And Can Contain Numbers</value>
+  </data>
+  <data name="CanNotDeleteThisTypeAsItsSeeded" xml:space="preserve">
+    <value>Can Not Delete This Type As Its Seeded</value>
+  </data>
+  <data name="CanNotEditThisTypeAsItsSeeded" xml:space="preserve">
+    <value>Can Not Edit This Type As Its Seeded</value>
+  </data>
+</root>

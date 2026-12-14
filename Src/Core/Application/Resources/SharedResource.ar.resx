@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>تمت-الاضافة-بنجاح</value>
+    <comment>تمت-الاضافة-بنجاح</comment>
+  </data>
+  <data name="CanNotAddMoreOrLessThanFourSubMedalsInQuarterlyGivigingTime" xml:space="preserve">
+    <value>لايمكن-ان-تعطي-اكتر-من-4وسام-للوسام-الربع-سنوي</value>
+    <comment>لايمكن-ان-تعطي-اكتر-من-4وسام-للوسام-الربع-سنوي</comment>
+  </data>
+  <data name="CanNotAddMoreOrlessThanTwelveSubMedalsInMonthlyGivigingTime" xml:space="preserve">
+    <value>لايمكن-ان-تعطي-اكتر-من-12وسام-للوسام-الشهري</value>
+    <comment>لايمكن-ان-تعطي-اكتر-من-12وسام-للوسام-الشهري</comment>
+  </data>
+  <data name="CannotAddMoreThanOneSubMedalInAnnuallyGivigingTime" xml:space="preserve">
+    <value>لايمكن-ان-تعطي-اكتر-من-وسام-للوسام-السنوي</value>
+    <comment>لايمكن-ان-تعطي-اكتر-من-وسام-للوسام-السنوي</comment>
+  </data>
+  <data name="CategoryRetrievedSuccessfully" xml:space="preserve">
+    <value>تم-اسسترجاع-التصنيف-بنجاح</value>
+    <comment>تم-اسسترجاع-التصنيف-بنجاح</comment>
+  </data>
+  <data name="DeletedSuccessfully" xml:space="preserve">
+    <value>تم-الحذف-بنجاح</value>
+    <comment>تم-الحذف-بنجاح</comment>
+  </data>
+  <data name="GivingUpdatedSuccessfully" xml:space="preserve">
+    <value>تم-المنح-بنجاح</value>
+  </data>
+  <data name="MedalIsRetrievedSuccessfully" xml:space="preserve">
+    <value> تم-استرجاع-الوسام-بنجاح</value>
+    <comment>تم-استرجاع-الوسام-بنجاح</comment>
+  </data>
+  <data name="MedalLoggedinuserNotFount" xml:space="preserve">
+    <value>هذا-المستخدم-غير-موجود</value>
+    <comment>هذا-المستخدم-غير-موجود</comment>
+  </data>
+  <data name="MedalLoggedinuserRetrievedSuccessfully" xml:space="preserve">
+    <value>تم-استرجاع-مسستخدم-الوسام-بنجاح</value>
+    <comment>تم-استرجاع-مسستخدم-الوسام-بنجاح</comment>
+  </data>
+  <data name="MedalWithIDCanNotUpdateAsItIsPublish" xml:space="preserve">
+    <value>لايمكن-التعديل-في-حالة-النشر</value>
+  </data>
+  <data name="NameArabicMustNotEmpty" xml:space="preserve">
+    <value>الاسم-باللغة-العربية-لايجب-ان-يكون-فارغ</value>
+    <comment>الاسم-باللغة-العربية-لايجب-ان-يكون-فارغ</comment>
+  </data>
+  <data name="NameArabicNotNULL" xml:space="preserve">
+    <value>الاسم-باللغة-العربية-لايجب-ان-يكون-فارغ</value>
+    <comment>الاسم-باللغة-العربية-لايجب-ان-يكون-فارغ</comment>
+  </data>
+  <data name="NameEnglishMustNotEmpty" xml:space="preserve">
+    <value>الاسم-باللغة-الانجليزية-لايجب-ان-يكون-فارغ</value>
+    <comment>الاسم-باللغة-الانجليزية-لايجب-ان-يكون-فارغ</comment>
+  </data>
+  <data name="NameEnglishNotNULL" xml:space="preserve">
+    <value>الاسم-باللغة-الانجليزية-لايجب-ان-يكون-فارغ</value>
+    <comment>الاسم-يجب-باللغة-العربية</comment>
+  </data>
+  <data name="NameInArabicMustBeWrittenInArabicAAndCanContainNumbers" xml:space="preserve">
+    <value>الاسم-يجب-باللغة-العربية</value>
+    <comment>الاسم-يجب-باللغة-العربية</comment>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>غيير-موجود</value>
+    <comment>غيير-موجود</comment>
+  </data>
+  <data name="OwnerMustNotBeEmptywhenIsDraft" xml:space="preserve">
+    <value>يجب-اضافة-المالك-في-حالة-النشر</value>
+  </data>
+  <data name="SubMedalsRetrievedSuccessfully" xml:space="preserve">
+    <value>تم-استرجاع-الاوسمة-بنجاح</value>
+    <comment>تم-استرجاع-الاوسمة-بنجاح</comment>
+  </data>
+  <data name="TheCombinationOfNameArAndNameEnMustBeUnique" xml:space="preserve">
+    <value>الاسم-باللغة-العربية-او-الانجليزية-محجوز-مسبقا</value>
+    <comment>الاسم-باللغة-العربية-او-الانجليزية-محجوز-مسبقا</comment>
+  </data>
+  <data name="ThisCategoryUsedInMedals" xml:space="preserve">
+    <value>هذا-التصنيف-مستخدم-في-الوسمة</value>
+    <comment>هذا-التصنيف-مستخدم-في-الوسمة</comment>
+  </data>
+  <data name="ThisUserHadGivinThisMeddals" xml:space="preserve">
+    <value>تم-منح-هذا-الوسام-لهذا-االيوزر</value>
+  </data>
+  <data name="ThisYearHaveAlreadyThisMedal" xml:space="preserve">
+    <value>هذا-العام-لديه-بالفعل-هذا-الوسام</value>
+    <comment>هذا-الوسام-لديه-بالفعل-هذا-الوسام</comment>
+  </data>
+  <data name="UpdateSuccessfully" xml:space="preserve">
+    <value>تم-التحديث-بنجاح</value>
+    <comment>تم-التحديث-بنجاح</comment>
+  </data>
+  <data name="CanNotAddMoreOrLessThanTwoSubMedalsInSemi_annuallyGivigingTime" xml:space="preserve">
+    <value>لايمكن-ان-تعطي-اكتر-من-2وسام-للوسام-النصف-سنوي</value>
+    <comment>لايمكن-ان-تعطي-اكتر-من-2وسام-للوسام-النصف-سنوي</comment>
+  </data>
+  <data name="CanNotAddMoreOrLessThanTwoSubMedalsInSemi_annuallyGivigingTime" xml:space="preserve">
+    <value>لايمكن-ان-تعطي-اكتر-من-2وسام-للوسام-النص سنوى</value>
+  </data>
+  <data name="SubMedalFinshed" xml:space="preserve">
+    <value>الوسام منتهى </value>
+  </data>
+  <data name="AlreadyIsExist" xml:space="preserve">
+    <value>الاسم مستخدم</value>
+  </data>
+  <data name="PleaseDonNotSendUserAndOrg" xml:space="preserve">
+    <value>لا يمكن منح المستخدم و الإدارة معا</value>
+  </data>
+  <data name="IDnotfoundornothavesubMedaltogive" xml:space="preserve">
+    <value>خطا ف id</value>
+  </data>
+  <data name="Younothavepermission" xml:space="preserve">
+    <value>ليس لديك صلاحية</value>
+  </data>
+  <data name="YoucantGiveMorethan" xml:space="preserve">
+    <value>لا يمكنك منح اكثر من </value>
+  </data>
+  <data name="AavalibeForIsRequired" xml:space="preserve">
+    <value>متاح ل مطلوب</value>
+  </data>
+  <data name="NumberOFMedalISRequired" xml:space="preserve">
+    <value>عدد الاوسمة مطلوب</value>
+  </data>
+  <data name="numberOfGivingSubMedalShouldBeLessThanOrEqualSumUsersAndOrgs" xml:space="preserve">
+    <value>يجب-ان-يكون-عدد-الاوسمة-اقل-من-او-يساوي-عدد-المرشحين-من-المستخدمين-و-المنظمات</value>
+  </data>
+  <data name="RetrievedSuccessfully" xml:space="preserve">
+    <value>تم الاسترجاع بنجاح</value>
+  </data>
+  <data name="FailedToSave" xml:space="preserve">
+    <value>حدث-خطا</value>
+  </data>
+  <data name="NameInEnglishMustBeWrittenInEnglishAndCanContainNumbers" xml:space="preserve">
+    <value>الاسم باللغة الإنجليزية يجب أن يكون مكتوبًا باللغة الإنجليزية ويمكن أن يحتوي على أرقام
+</value>
+  </data>
+  <data name="CanNotDeleteThisTypeAsItsSeeded" xml:space="preserve">
+    <value>لا يمكن حذف هذا النوع لانه مضاف من الادمن</value>
+  </data>
+  <data name="CanNotEditThisTypeAsItsSeeded" xml:space="preserve">
+    <value>لا يمكن تعديل هذا النوع لانه مضاف من الادمن</value>
+  </data>
+</root>
